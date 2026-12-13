@@ -1,3 +1,5 @@
+![Daily Expense Tracker logo](app-logo.png)
+
 # Daily Expense Tracker
 
 A simple, offline-first expense tracker web app by ZararAzam.
